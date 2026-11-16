@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Evolution, architecture, and the choices behind everyday browsing."><title>Browser quiz | Kaleb Harper</title><link rel="stylesheet" href="styles.css"><script src="quiz.js" defer></script></head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<!-- Shared header and navigation remain consistent across all pages. -->
+<header class="site-header"><a class="site-name" href="index.html">BROWSER STUDIES<span>Kaleb Harper / IT 3203</span></a><p class="edition">Research project<br>Milestone 02</p></header>
+<div class="layout"><nav aria-label="Main navigation"><p class="nav-label">CONTENTS</p><a href="index.html">Home</a><a href="history.html">History</a><a href="how-browsers-work.html">How browsers work</a><a href="security.html">Security &amp; privacy</a><a href="performance.html">Performance &amp; future</a><a href="concepts.html">Key concepts</a><a href="references.html">References</a><a href="about.html">About</a><a href="quiz.html" aria-current="page">Quiz</a></nav>
+<main id="main">
+<header class="page-header"><p class="eyebrow">IT 3203 / 09</p><h1>Browser quiz</h1>
+<p class="subtitle">Ten questions on the research. Score 7 out of 10 to pass.</p></header>
+<p>You have 10 minutes after you select Start quiz. When time runs out, your current answers are submitted automatically.</p>
+<noscript><p>Enable JavaScript to take this quiz.</p></noscript>
+<div class="quiz-toolbar"><button id="start" type="button">Start quiz</button><span id="timer" role="timer" aria-label="Time remaining">10:00</span></div>
+<section id="results" hidden tabindex="-1" aria-labelledby="result-title"></section>
+<form id="browser-quiz" hidden>
+<!-- Fieldsets group each question and its answer controls. -->
+<fieldset>
+<legend>1. What system translates a hostname into an IP address?</legend>
+<label for="q1">Your answer</label> <input type="text" id="q1" name="q1" autocomplete="off">
+</fieldset>
+<fieldset>
+<legend>2. What three-letter abbreviation names the tree built from HTML?</legend>
+<label for="q2">Your answer</label> <input type="text" id="q2" name="q2" autocomplete="off">
+</fieldset>
+<fieldset>
+<legend>3. Which stage calculates element sizes and positions?</legend>
+<label><input type="radio" name="q3" value="Painting"> Painting</label>
+<label><input type="radio" name="q3" value="Layout"> Layout</label>
+<label><input type="radio" name="q3" value="DNS lookup"> DNS lookup</label>
+</fieldset>
+<fieldset>
+<legend>4. Which protocol protects HTTP traffic using encryption?</legend>
+<label><input type="radio" name="q4" value="HTTPS"> HTTPS</label>
+<label><input type="radio" name="q4" value="DNS"> DNS</label>
+<label><input type="radio" name="q4" value="HTML"> HTML</label>
+</fieldset>
+<fieldset>
+<legend>5. Which early browser helped popularize graphical browsing in 1993?</legend>
+<label><input type="radio" name="q5" value="Safari"> Safari</label>
+<label><input type="radio" name="q5" value="Chrome"> Chrome</label>
+<label><input type="radio" name="q5" value="NCSA Mosaic"> NCSA Mosaic</label>
+</fieldset>
+<fieldset>
+<legend>6. Which parts of a URL determine its origin? Select all that apply.</legend>
+<label><input type="checkbox" name="q6" value="Scheme"> Scheme</label>
+<label><input type="checkbox" name="q6" value="Hostname"> Hostname</label>
+<label><input type="checkbox" name="q6" value="Port"> Port</label>
+<label><input type="checkbox" name="q6" value="Path"> Path</label>
+</fieldset>
+<fieldset>
+<legend>7. What limits the resources a renderer process can access?</legend>
+<label><input type="radio" name="q7" value="Caching"> Caching</label>
+<label><input type="radio" name="q7" value="Sandboxing"> Sandboxing</label>
+<label><input type="radio" name="q7" value="Compositing"> Compositing</label>
+</fieldset>
+<fieldset>
+<legend>8. Which technique can avoid downloading a reusable resource again?</legend>
+<label><input type="radio" name="q8" value="Caching"> Caching</label>
+<label><input type="radio" name="q8" value="Painting"> Painting</label>
+<label><input type="radio" name="q8" value="Site isolation"> Site isolation</label>
+</fieldset>
+<fieldset>
+<legend>9. What does the browser build from CSS rules?</legend>
+<label><input type="radio" name="q9" value="CSSOM"> CSSOM</label>
+<label><input type="radio" name="q9" value="DNS"> DNS</label>
+<label><input type="radio" name="q9" value="URL"> URL</label>
+</fieldset>
+<fieldset>
+<legend>10. What can make interactions slow even after a page has loaded?</legend>
+<label><input type="radio" name="q10" value="A long task on the main thread"> A long task on the main thread</label>
+<label><input type="radio" name="q10" value="A short page title"> A short page title</label>
+<label><input type="radio" name="q10" value="An unused bookmark"> An unused bookmark</label>
+</fieldset>
+<div class="quiz-toolbar"><button type="submit">Submit answers</button><button type="reset">Reset quiz</button></div>
+</form>
+</main></div>
+<footer><p>A class project by Kaleb Harper · Kennesaw State University</p><a href="https://ksuweb.github.io/IT3203/">IT 3203 course website</a></footer>
+</body></html>

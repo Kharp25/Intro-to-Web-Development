@@ -7,3 +7,19 @@
 #contents{scroll-margin-top:24px}
 @media(max-width:800px){.site-header,footer{padding:24px}.layout{grid-template-columns:1fr;gap:28px;padding:24px}nav{position:static;display:flex;flex-wrap:wrap;gap:4px 12px;border-bottom:1px solid var(--line);padding-bottom:18px}nav .nav-label{width:100%;margin:0}nav a{margin:0;padding:6px 8px;font-size:12px;border-left:0;border-bottom:2px solid transparent}.page-header{padding-bottom:24px}.subtitle{font-size:17px}footer{flex-direction:column;gap:8px}.intro{font-size:18px}.details{grid-template-columns:100px 1fr}}
 @media print{nav,.edition,.next-page,.skip-link{display:none}.layout{display:block;padding:0}.site-header,footer{padding:16px 0}body{background:white;color:black;font-size:11pt}h1{font-size:30pt}a{color:inherit}.page-header{margin-top:20px}}
+
+/* Group answers under their questions, with space for keyboard focus. */
+.quiz-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0; }
+#timer { font-variant-numeric: tabular-nums; padding: .25rem .75rem; border: 1px solid var(--line); }
+#browser-quiz fieldset { border: 1px solid var(--line); margin: 0 0 1.5rem; padding: 1rem; min-width: 0; }
+#browser-quiz legend { font-weight: bold; padding: 0 .35rem; max-width: 100%; }
+#browser-quiz label { display: block; padding: .2rem 0; }
+#browser-quiz input { accent-color: var(--accent); }
+#browser-quiz input[type="text"] { font: inherit; padding: .35rem; max-width: 100%; border: 1px solid var(--muted); }
+.quiz-toolbar button, #results button { font: inherit; cursor: pointer; color: white; background: var(--accent); border: 1px solid var(--accent); border-radius: 3px; padding: .35rem .85rem; }
+.quiz-toolbar button:hover, #results button:hover { background: #153c39; }
+.quiz-toolbar button:focus-visible, #results button:focus-visible, #browser-quiz input:focus-visible { outline: 3px solid #a65d25; outline-offset: 3px; }
+#results li { border-bottom: 1px solid var(--line); padding: .8rem 0; }
+#results li p { margin: 0; }
+.correct { color: #20623e; font-weight: bold; }
+.incorrect { color: #892c33; font-weight: bold; }
